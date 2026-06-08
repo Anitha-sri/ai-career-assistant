@@ -169,21 +169,21 @@ st.markdown("""
 def _init_state():
     defaults = {
         "resume_text": "",
-        "parsed_resume": None,
-        "ats_result": None,
-        "jd_result": None,
+        "parsed_resume": {},
+        "ats_result": {},
+        "jd_result": {},
         "interview_history": [],
         "current_question": "",
         "interview_level": "Intermediate",
-        "roadmap_result": None,
-        "improvement_result": None,
-        "iq_result": None,
+        "roadmap_result": {},
+        "improvement_result": {},
+        "iq_result": {},
         "gemini_key": os.getenv("GEMINI_API_KEY", ""),
     }
+
     for k, v in defaults.items():
         if k not in st.session_state:
             st.session_state[k] = v
-
 
 _init_state()
 

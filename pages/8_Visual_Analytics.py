@@ -31,10 +31,10 @@ st.markdown("All your career insights in one place.")
 st.markdown("---")
 
 # Pull session data
-parsed = st.session_state.get("parsed_resume", {})
-ats_result = st.session_state.get("ats_result", {})
-jd_result = st.session_state.get("jd_result", {})
-interview_history = st.session_state.get("interview_history", [])
+parsed = st.session_state.get("parsed_resume") or {}
+ats_result = st.session_state.get("ats_result") or {}
+jd_result = st.session_state.get("jd_result") or {}
+interview_history = st.session_state.get("interview_history") or []
 skills = parsed.get("Skills", []) if parsed else []
 
 has_any = any([parsed, ats_result, jd_result, interview_history])
