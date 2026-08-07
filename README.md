@@ -3,7 +3,6 @@
 A production-quality web application that analyzes resumes, matches job descriptions, generates interview questions, runs AI mock interviews, and creates personalized learning roadmaps — all powered by **Google Gemini AI**.
 
 ---
-
 ## 📸 Features
 
 | Page | Feature |
@@ -161,7 +160,7 @@ Open your browser at `http://localhost:8501`
 - All data is stored in session state and clears when you close the browser tab.
 
 ---
+## 🌐 Live Application
 
-## 📄 License
-
-MIT License — free to use, modify, and distribute.
+**Access the application:**  
+[AI Career Assistant & Resume Analyzer](https://ai-career-assistant-1211.streamlit.app/)
